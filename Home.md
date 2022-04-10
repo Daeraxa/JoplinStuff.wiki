@@ -1,1 +1,1 @@
-Welcome to the JoplinStuff wiki!
+Welcome to the JoplinStuff
